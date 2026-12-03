@@ -45,7 +45,7 @@ dependencies:
   animated_text_kit: 4.2.2
   webview_flutter: ^4.4.3
   lottie: ^2.6.0
-  fluttertoast: ^8.2.5
+  fluttertoast: ^8.2.14
   cupertino_icons: ^1.0.2
   flutter_launcher_icons: ^0.13.1
   encrypt: 5.0.3
