@@ -1,19 +1,21 @@
 # Halo-Wallpaper
 
-### generate icons command
+A Flutter wallpaper browser with categories, discovery, and image previews.
 
-# flutter pub run flutter_launcher_icons:main
+![Halo-Wallpaper](assets/image/logo.png)
 
-### shot-summary
+## Run on Android
 
-# Halo Wallpaper is a collection of massive ultra-high definition themed beautiful picture wallpapers
+Install Flutter 3.41.2, JDK 17 or 21, and the Android SDK. Check the setup with `flutter doctor`.
 
-### summary
+```sh
+flutter pub get
+flutter run
+flutter build apk --debug
+```
 
-# Halo Wallpaper is a collection of massive ultra-high definition themed beautiful picture wallpapers, with multiple categories and sub fields for users to choose from. Exquisite picture wallpapers with high-definition large images to choose from. There is always one wallpaper that suits you, including scenic wallpapers, film and television character wallpapers, Kawaii wallpapers, animal wallpapers, city wallpapers, mechanical car wallpapers, handsome man wallpapers, storytelling wallpapers, celebrity classification wallpapers, design wallpapers, emotional wallpapers, visual wallpapers, text wallpapers, and landscape wallpapers. High definition dynamic wallpapers, 3D dynamic wallpapers, animal dynamic wallpapers, game dynamic wallpapers, popular recommended wallpapers, entertainment celebrity wallpapers, and popular film and television dynamic wallpapers.
+For a signed release, create an ignored `android/keystore.properties` with your own `storeFile`, `storePassword`, `keyAlias`, and `keyPassword`.
 
+## License
 
-
-## Local release signing
-
-To sign release builds, create an ignored keystore.properties in the Android Gradle root (android/ for Flutter projects). Set storeFile, storePassword, keyAlias and keyPassword. Use your own signing key.
+Pixmori-owned source code is available under the [MIT License](LICENSE). Third-party code, dependencies, and media assets retain their original terms.
