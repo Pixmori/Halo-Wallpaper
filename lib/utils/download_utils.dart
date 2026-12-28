@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
-import 'package:image_gallery_saver/image_gallery_saver.dart';
+import 'package:image_gallery_saver_plus/image_gallery_saver_plus.dart';
 import 'package:path_provider/path_provider.dart';
 
 typedef ProgressCallback = void Function(double progress);
@@ -31,7 +31,7 @@ class DownloadUtils {
       }
       await fileStream.flush();
       await fileStream.close();
-      await ImageGallerySaver.saveFile(file.path);
+      await ImageGallerySaverPlus.saveFile(file.path);
       return true;
     } catch (e) {
       return false;
